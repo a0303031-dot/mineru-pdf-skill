@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# 解析產出與 PDF 不要進版控（可能含機密文件內容）
+*.pdf
+pdf-workspace/
+*.xlsx
